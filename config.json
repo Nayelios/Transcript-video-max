@@ -1,0 +1,15 @@
+{
+    "modele_whisper": "large-v3-turbo",
+    "langue": "fr",
+    "formats_sortie": {
+        "txt": true,
+        "srt": true,
+        "vtt": false,
+        "json": false
+    },
+    "dossier_sortie": "I:\\Prog Antigravity\\Transcript video max\\sorties",
+    "ignorer_transcrits": true,
+    "ouvrir_dossier": false,
+    "jobs_simultanes": 1,
+    "type_calcul": "float16"
+}

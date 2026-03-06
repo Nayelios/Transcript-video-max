@@ -1,0 +1,10 @@
+customtkinter>=5.2.0
+faster-whisper>=1.0.0
+rich>=13.7.0
+pyinstaller>=6.4.0
+torch==2.5.1+cu124; sys_platform == 'win32'
+--extra-index-url https://download.pytorch.org/whl/cu124
+ctranslate2>=4.1.0
+ffmpeg-python>=0.2.0
+tkinterdnd2>=0.3.0
+ffmpeg-python>=0.2.0

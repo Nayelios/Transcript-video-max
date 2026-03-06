@@ -1,0 +1,161 @@
+2026-03-06 11:09:12 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:09:12 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:14:55 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:14:55 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:14:55 - root - INFO - Chargement du modèle Whisper: base (Calcul: float16)
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/model.bin "HTTP/1.1 302 Found"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 200 OK"
+2026-03-06 11:14:56 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/xet-read-token/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66 "HTTP/1.1 200 OK"
+2026-03-06 11:14:59 - root - INFO - Modèle base chargé avec succès.
+2026-03-06 11:14:59 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:14:59 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:14:59 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:16:40 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:16:40 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:17:08 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:17:08 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:17:08 - root - INFO - Chargement du modèle Whisper: base (Calcul: float16)
+2026-03-06 11:17:09 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:17:10 - root - INFO - Modèle base chargé avec succès.
+2026-03-06 11:17:10 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:17:10 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:17:10 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:21:13 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:21:13 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:21:22 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:21:23 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:21:23 - root - INFO - Chargement du modèle Whisper: base (Calcul: float16)
+2026-03-06 11:21:23 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:21:24 - root - INFO - Modèle base chargé avec succès.
+2026-03-06 11:21:24 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:21:24 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:21:25 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:21:25 - root - ERROR - Erreur UI Fichier Unique: Library cublas64_12.dll is not found or cannot be loaded
+2026-03-06 11:23:36 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:23:36 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:24:01 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:24:01 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:24:01 - root - INFO - Chargement du modèle Whisper: base (Calcul: float16)
+2026-03-06 11:24:02 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:24:03 - root - INFO - Modèle base chargé avec succès.
+2026-03-06 11:24:03 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:24:03 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:24:03 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:24:03 - root - ERROR - Erreur UI Fichier Unique: Library cublas64_12.dll is not found or cannot be loaded
+2026-03-06 11:27:45 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:27:45 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:27:46 - root - INFO - GPU détecté via Torch: NVIDIA GeForce RTX 3080 Ti (12287 Mo VRAM)
+2026-03-06 11:28:42 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:28:42 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:28:42 - root - INFO - Chargement du modèle Whisper: base (Calcul: float16)
+2026-03-06 11:28:43 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:28:43 - root - INFO - Modèle base chargé avec succès.
+2026-03-06 11:28:43 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:28:44 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:28:44 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:28:44 - faster_whisper - INFO - Detected language 'fr' with probability 0.98
+2026-03-06 11:28:44 - root - INFO - Langue détectée: FR (Probabilité: 0.98)
+2026-03-06 11:28:46 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:38:50 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:38:50 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:38:50 - root - INFO - GPU détecté via Torch: NVIDIA GeForce RTX 3080 Ti (12287 Mo VRAM)
+2026-03-06 11:40:28 - root - INFO - [bold green]Système de journalisation initialisé[/bold green] (Logs dans journaux/app.log)
+2026-03-06 11:40:28 - root - INFO - Base de données historique.db chargée.
+2026-03-06 11:40:29 - root - INFO - GPU détecté via Torch: NVIDIA GeForce RTX 3080 Ti (12287 Mo VRAM)
+2026-03-06 11:44:39 - root - INFO - Historique des jobs vidé.
+2026-03-06 11:45:30 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:45:31 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:45:31 - root - INFO - Chargement du modèle Whisper: medium (Calcul: float16)
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-medium/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin "HTTP/1.1 302 Found"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-medium/08e178d48790749d25932bbc082711ddcfdfbc4f/vocabulary.txt "HTTP/1.1 200 OK"
+2026-03-06 11:45:31 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-medium/xet-read-token/08e178d48790749d25932bbc082711ddcfdfbc4f "HTTP/1.1 200 OK"
+2026-03-06 11:45:40 - root - INFO - Modèle medium chargé avec succès.
+2026-03-06 11:45:40 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:45:40 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:45:41 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:45:41 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:45:41 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:45:47 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:45:47 - root - INFO - Début de l'extraction audio pour 2025-02-13 23-38-52.mkv
+2026-03-06 11:45:49 - root - INFO - Extraction audio terminée: 2025-02-13 23-38-52_temp.wav
+2026-03-06 11:45:49 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-02-13 23-38-52_temp.wav (Langue cible: Auto)
+2026-03-06 11:45:50 - faster_whisper - INFO - Processing audio with duration 01:34.016
+2026-03-06 11:45:50 - faster_whisper - INFO - VAD filter removed 00:02.896 of audio
+2026-03-06 11:45:50 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:45:50 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:45:57 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:45:57 - root - INFO - Début de l'extraction audio pour 2025-02-19 17-58-10.mkv
+2026-03-06 11:45:58 - root - INFO - Extraction audio terminée: 2025-02-19 17-58-10_temp.wav
+2026-03-06 11:45:58 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-02-19 17-58-10_temp.wav (Langue cible: Auto)
+2026-03-06 11:45:58 - faster_whisper - INFO - Processing audio with duration 04:49.301
+2026-03-06 11:45:59 - faster_whisper - INFO - VAD filter removed 00:20.560 of audio
+2026-03-06 11:46:00 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:46:00 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:46:20 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:49:31 - root - INFO - Historique des jobs vidé.
+2026-03-06 11:50:26 - root - INFO - Début de l'extraction audio pour 2025-01-24 13-34-41.mkv
+2026-03-06 11:50:27 - root - INFO - Extraction audio terminée: 2025-01-24 13-34-41_temp.wav
+2026-03-06 11:50:27 - root - INFO - Chargement du modèle Whisper: large-v3-turbo (Calcul: float16)
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/mobiuslabsgmbh/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/revision/main "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin "HTTP/1.1 302 Found"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/dropbox-dash/faster-whisper-large-v3-turbo/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json "HTTP/1.1 200 OK"
+2026-03-06 11:50:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/dropbox-dash/faster-whisper-large-v3-turbo/xet-read-token/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf "HTTP/1.1 200 OK"
+2026-03-06 11:50:41 - root - INFO - Modèle large-v3-turbo chargé avec succès.
+2026-03-06 11:50:41 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-01-24 13-34-41_temp.wav (Langue cible: Auto)
+2026-03-06 11:50:42 - faster_whisper - INFO - Processing audio with duration 01:03.253
+2026-03-06 11:50:42 - faster_whisper - INFO - VAD filter removed 00:04.064 of audio
+2026-03-06 11:50:42 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:50:42 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:50:46 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:50:46 - root - INFO - Début de l'extraction audio pour 2025-02-13 23-38-52.mkv
+2026-03-06 11:50:47 - root - INFO - Extraction audio terminée: 2025-02-13 23-38-52_temp.wav
+2026-03-06 11:50:47 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-02-13 23-38-52_temp.wav (Langue cible: Auto)
+2026-03-06 11:50:47 - faster_whisper - INFO - Processing audio with duration 01:34.016
+2026-03-06 11:50:47 - faster_whisper - INFO - VAD filter removed 00:02.896 of audio
+2026-03-06 11:50:48 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:50:48 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:50:50 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 11:50:50 - root - INFO - Début de l'extraction audio pour 2025-02-19 17-58-10.mkv
+2026-03-06 11:50:51 - root - INFO - Extraction audio terminée: 2025-02-19 17-58-10_temp.wav
+2026-03-06 11:50:51 - root - INFO - Début de la transcription pour I:\Prog Antigravity\Transcript video max\sorties\2025-02-19 17-58-10_temp.wav (Langue cible: Auto)
+2026-03-06 11:50:51 - faster_whisper - INFO - Processing audio with duration 04:49.301
+2026-03-06 11:50:52 - faster_whisper - INFO - VAD filter removed 00:20.560 of audio
+2026-03-06 11:50:53 - faster_whisper - INFO - Detected language 'fr' with probability 1.00
+2026-03-06 11:50:53 - root - INFO - Langue détectée: FR (Probabilité: 1.00)
+2026-03-06 11:51:10 - root - INFO - Exportation terminée. Fichiers créés : 2
+2026-03-06 14:21:12 - root - INFO - GPU détecté via Torch: NVIDIA GeForce RTX 3080 Ti (12287 Mo VRAM)

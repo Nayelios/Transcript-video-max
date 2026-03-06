@@ -1,0 +1,48 @@
+1
+00:00:02,899 --> 00:00:09,160
+Quand les machines prennent le pouvoir vers une économie pilotée par l'intelligence artificielle et l'automatisation
+
+2
+00:00:09,160 --> 00:00:11,439
+Introduction
+
+3
+00:00:11,439 --> 00:00:20,899
+L'avènement de l'intelligence artificielle, IA, et des technologies d'automatisation a déjà transformé nombre de nos pratiques quotidiennes.
+
+4
+00:00:21,780 --> 00:00:25,839
+Du traitement automatique des mails au système de recommandation sur Internet,
+
+5
+00:00:25,839 --> 00:00:37,200
+Récemment, des acteurs de la tech et des utilisateurs sur les réseaux sociaux évoquent un futur où des outils comme ChatGPT ne se contenteraient pas d'assister,
+
+6
+00:00:37,880 --> 00:00:42,619
+mais prendraient littéralement le contrôle de nombreuses tâches fastidieuses, voire complexes.
+
+7
+00:00:43,479 --> 00:00:49,539
+Ce scénario, où l'automatisation décuple ses capacités, soulève une question fondamentale.
+
+8
+00:00:49,539 --> 00:00:57,820
+Si les machines deviennent les principaux acteurs de la création de valeurs et dans la gestion des processus,
+
+9
+00:00:58,960 --> 00:01:07,540
+comment l'économie, et par extension la société, pourrait-elle continuer de fonctionner normalement ?
+
+10
+00:01:08,060 --> 00:01:15,540
+Cet article se propose d'explorer en profondeur cette interrogation en s'appuyant sur diverses perspectives,
+
+11
+00:01:15,540 --> 00:01:24,700
+en analysant les implications économiques et sociales d'un futur dominé par les interactions machine-machine,
+
+12
+00:01:25,640 --> 00:01:32,500
+et en envisageant des pistes pour réinventer nos modèles économiques et nos rapports au travail.
+
